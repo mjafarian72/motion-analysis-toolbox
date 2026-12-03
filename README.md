@@ -1,5 +1,8 @@
 # Motion Analysis MATLAB Scripts
 
+# If you use this toolbox or pipeline in your research, please cite our paper:
+Jafarian, M., Komeili, A., Salehi, R. et al. Gait-triggered neuromuscular electrical stimulation as an adjunct to an offloading knee brace in medial knee osteoarthritis: a pilot randomized controlled trial. Sci Rep (2026). https://doi.org/10.1038/s41598-026-74572-7
+
 ## Overview
 This repository contains MATLAB scripts for processing motion analysis data exported from Vicon Nexus, including EMG, trajectory, model outputs, and force plate signals.
 
